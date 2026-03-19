@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Pixel Brawl Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud-top">
+      <h1>Pixel Brawl Quest</h1>
+      <p id="statusText">Explore the town, challenge rivals, and chain combos!</p>
+    </header>
+
+    <section class="canvas-wrap">
+      <canvas id="game" width="512" height="288" aria-label="Pixel Brawl Quest game canvas"></canvas>
+    </section>
+
+    <section class="hud-bars" aria-label="health bars">
+      <div class="bar-group">
+        <span>YOU</span>
+        <div class="bar"><i id="playerHpBar"></i></div>
+      </div>
+      <div class="bar-group">
+        <span>RIVAL</span>
+        <div class="bar"><i id="enemyHpBar"></i></div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="touch controls">
+      <div class="dpad">
+        <button data-act="left">◀</button>
+        <button data-act="up">▲</button>
+        <button data-act="down">▼</button>
+        <button data-act="right">▶</button>
+      </div>
+      <div class="actions">
+        <button data-act="light" class="atk light">Light</button>
+        <button data-act="heavy" class="atk heavy">Heavy</button>
+        <button data-act="jump" class="atk jump">Jump</button>
+        <button data-act="block" class="atk block">Block</button>
+      </div>
+    </section>
+
+    <footer class="tips">
+      <p><strong>Combos:</strong> Light → Light → Heavy, or Jump → Heavy. Keyboard: arrows/WASD + J/K/L/I.</p>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
